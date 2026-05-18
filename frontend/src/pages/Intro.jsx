@@ -35,7 +35,6 @@ export default function Intro() {
               <p><b>Student:</b> Oduwole Olabanji Hassan</p>
               <p><b>Department:</b> Computer Science</p>
               <p><b>Matric No:</b> 220303010008</p>
-              <p><b>Prepared with support from:</b> Bada Muiz Chika</p>
             </div>
           </div>
         </div>
