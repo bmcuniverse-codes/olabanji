@@ -1,7 +1,6 @@
 # Design and Implementation of an Online Disaster Report Management System
 
 Student: **Oduwole Olabanji Hassan**  
-Developer/Friend: **Bada Muiz Chika**  
 Department: **Computer Science**  
 Matric Number: **220303010008**
 
